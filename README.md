@@ -21,3 +21,9 @@ MATLAB script to visualize PCA results from GROMACS MD trajectories.
 *Input:* hbond-num.xvg - hydrogen bond count over time (from gmx hbond -num)
 
 Plots the number of protein-ligand hydrogen bonds vs time and exports HBonds.png (600 dpi).
+
+## MM-GBSA energy components
+
+*Input:* FINAL_RESULTS.csv with columns Frame, VDW, EEL, POLAR, SASA, TOTAL
+
+Plots each MM-GBSA energy component over the trajectory, with a moving average on the total binding energy. Exports MMGBSA_Components.png (600 dpi).
