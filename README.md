@@ -1,2 +1,16 @@
 # GROMACS-analysis
 MATLAB scripts for analyzing and plotting GROMACS MD simulation data (PCA, free energy landscapes)
+paste this in:
+
+# PCA and Free Energy Landscape plots (GROMACS + MATLAB)
+
+MATLAB script to visualize PCA results from GROMACS MD trajectories.
+
+**Input:** `pca2d.xvg` - 2D projection of a trajectory onto PC1 and PC2 (from `gmx anaeig`)
+
+**What it does:**
+- Scatter plot of PC1 vs PC2, colored by time
+- 2D histogram (free energy landscape style projection)
+- Exports `PCA_PC1_PC2.png` (300 dpi) and `.fig`
+
+**Usage:** put `pca2d.xvg` in the same folder and run `pca_plot.m`
