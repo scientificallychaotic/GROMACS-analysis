@@ -14,3 +14,10 @@ MATLAB script to visualize PCA results from GROMACS MD trajectories.
 - Exports `PCA_PC1_PC2.png` (300 dpi) and `.fig`
 
 **Usage:** put `pca2d.xvg` in the same folder and run `pca_plot.m`
+
+
+## H-bond time series plot
+
+*Input:* hbond-num.xvg - hydrogen bond count over time (from gmx hbond -num)
+
+Plots the number of protein-ligand hydrogen bonds vs time and exports HBonds.png (600 dpi).
