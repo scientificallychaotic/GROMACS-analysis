@@ -27,3 +27,10 @@ Plots the number of protein-ligand hydrogen bonds vs time and exports HBonds.png
 *Input:* FINAL_RESULTS.csv with columns Frame, VDW, EEL, POLAR, SASA, TOTAL
 
 Plots each MM-GBSA energy component over the trajectory, with a moving average on the total binding energy. Exports MMGBSA_Components.png (600 dpi).
+
+
+## MM-GBSA total binding energy
+
+**Input:** `FINAL_RESULTS.csv` with a TOTAL column (Frame column optional)
+
+Plots the total binding free energy over the trajectory with a moving average and mean line, and prints mean +/- SD. Exports `MMGBSA_Total.png` (600 dpi) and `.fig`
